@@ -20,7 +20,7 @@ readonly class CreatePostDTO
     {
         return new self(
             $request->input('title'),
-            $request->input('content')
+            $request->input('content'),
         );
     }
 }
